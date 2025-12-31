@@ -1,14 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lasco — Websites designed to grow real businesses.</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Lasco is a boutique web studio dedicated to crafting digital experiences for businesses that value quality, clarity, and long-term partnerships." />
+    <meta property="og:title" content="Lasco — Websites designed to grow real businesses." />
+    <meta property="og:description" content="We design and build modern, fast, and reliable websites for local brands that want to look professional and convert visitors into customers." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
         theme: {
@@ -30,43 +35,9 @@
         }
       }
     </script>
-    <style>
-      body {
-        background-color: #0A0A0A;
-        color: #F5F5F5;
-        overflow-x: hidden;
-      }
-      ::selection {
-        background: #3B82F6;
-        color: #F5F5F5;
-      }
-      .line-reveal {
-        overflow: hidden;
-      }
-      .line-reveal > div {
-        display: inline-block;
-      }
-      /* Smooth scrolling simulation */
-      html {
-        scroll-behavior: smooth;
-      }
-    </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
-    "gsap/": "https://esm.sh/gsap@^3.14.2/",
-    "gsap": "https://esm.sh/gsap@^3.14.2"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
+  </head>
   <body>
     <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
-</body>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
